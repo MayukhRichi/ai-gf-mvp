@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-dotenv
+google-genai
+langchain-core
+langchain-google-genai
+ruff>=0.8.0
